@@ -1,5 +1,3 @@
-# Larawhale cms
-
 A Laravel package that provides the features of a content management system to any new or existing Laravel application.
 
 The package uses a simple concept of two entities, entries and fields. Entries can be seen as models, where fields are the properties of these models. This concept allows for simple and quick adjustments to the data that is shown to the users.
