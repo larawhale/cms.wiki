@@ -31,6 +31,8 @@ The following properties can be used to configure any field. More properties can
 | `config.rules` | array | The value of the rules will be used to validate the input the user has given during creating or updating an entry. The rules are written exactly the same way as you are used to in a Laravel application. This means you could use custom rules, closures or other <a href="https://laravel.com/docs/master/validation" target="_blank">validation features</a> Laravel supplies. |
 
 
+# DO NOT FORGET `INPUT_ATTRIBTUES`
+
 ### Field types
 
 The `type` property will allow you to control how a field should behave.
