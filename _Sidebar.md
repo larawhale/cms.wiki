@@ -1,0 +1,5 @@
+* [Home](https://github.com/larawhale/cms/wiki/Introduction)
+* [Getting started](https://github.com/larawhale/cms/wiki/Getting-started)
+    * [Installation](https://github.com/larawhale/cms/wiki/Getting-started#installation)
+    * [Creating a user](https://github.com/larawhale/cms/wiki/Getting-started#creating-a-user)
+    * [Entry configuration](https://github.com/larawhale/cms/wiki/Getting-started#entry-configuration)
