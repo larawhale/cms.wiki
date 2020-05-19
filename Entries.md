@@ -1,8 +1,30 @@
-The models of the CMS.
+Entries are just like models. They are objects that contain properties with values. The developer will control which properties are available by configuration. Properties are configured by adding fields to the entry.
 
-## Configuration
+### Configuration
+
+For an entry to be made available it first needs to be configured.
+
+A typical entry configuration file would look something like this:
+
+```php
+return [
+    'type' => 'post',
+    'name' => 'Post',
+    'table_columns' => ['title', 'author.name'],
+    'view' => 'entries.post',
+    'fields' => [
+        //
+    ],
+];
+```
+
+#### File location
 
 The configuration of your entries live in the default `resources/entries` folder. However you are free the configure a different path by changing the `cms.entries.path` configuration.
+
+#### Properties
+
+These are all the properties made available for configurating an entry.
 
 | Property | Type | Description |
 |-----------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
