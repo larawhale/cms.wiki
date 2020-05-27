@@ -1,8 +1,10 @@
-* [Introduction](https://github.com/larawhale/cms/wiki/Introduction)
-* [The concept](https://github.com/larawhale/cms/wiki/The-concept)
-* [Installation](https://github.com/larawhale/cms/wiki/Installation)
-* Entries
-    * [Configuration](https://github.com/larawhale/cms/wiki/Entry-configuration)
-* Fields
-    * [Configuration](https://github.com/larawhale/cms/wiki/Field-configuration)
-    * [Types](https://github.com/larawhale/cms/wiki/Getting-started#Field-types)
+[Introduction](https://github.com/larawhale/cms/wiki/Introduction) <br />
+[The concept](https://github.com/larawhale/cms/wiki/The-concept) <br />
+[Installation](https://github.com/larawhale/cms/wiki/Installation) <br />
+
+#### Entries
+[Configuration](https://github.com/larawhale/cms/wiki/Entry-configuration) <br />
+
+#### Fields
+[Configuration](https://github.com/larawhale/cms/wiki/Field-configuration) <br />
+[Types](https://github.com/larawhale/cms/wiki/Getting-started#Field-types)
