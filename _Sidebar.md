@@ -7,4 +7,4 @@
 
 #### Fields
 [Configuration](https://github.com/larawhale/cms/wiki/Field-configuration) <br />
-[Types](https://github.com/larawhale/cms/wiki/Getting-started#Field-types)
+[Types](https://github.com/larawhale/cms/wiki/Field-types)
