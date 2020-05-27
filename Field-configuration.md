@@ -30,18 +30,7 @@ The following properties can be used to configure any field. More properties can
 | `config.label` | string | This property will be used to display to the user, it is the label of the field. The package will try to translate this value, so a value like `inputs.title.label` might be translated. |
 | `config.rules` | array | The value of the rules will be used to validate the input the user has given during creating or updating an entry. The rules are written exactly the same way as you are used to in a Laravel application. This means you could use custom rules, closures or other <a href="https://laravel.com/docs/master/validation" target="_blank">validation features</a> Laravel supplies. |
 
-
-# DO NOT FORGET `INPUT_ATTRIBTUES`
-
-### Field types
-
-The `type` property will allow you to control how a field should behave.
-
-#### Default field
-
-By default all fields will be handled by the `InputField` class. This field class will render an `input` element with the value of `type` as its `type` attribute. This "default" field can be configured by changing the `cms.fields.classes.default` configuration.
-
-#### Custom field
+<!-- #### Custom field
 
 It is possible to create your own custom field classes. You might for example wish to render a more complex input field in the user interface or do some additional things during the saving to the database.
 
@@ -123,4 +112,4 @@ return [
 ];
 ```
 
-Your new field will now be visible in the user interface and will do additional things during the saving to the database.
+Your new field will now be visible in the user interface and will do additional things during the saving to the database. -->
