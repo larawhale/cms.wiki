@@ -1,5 +1,7 @@
 The `type` property will allow you to control how a field should behave.
 
+<!-- Add list of all types here -->
+
 ### Default
 
 By default all fields will be handled by the [input](#input) field. This means this package will use this type whenever a value for `type` in the field configuration is used that has not been configured in the `cms.fields.classes` array.
