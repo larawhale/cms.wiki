@@ -1,6 +1,6 @@
 Entries are just like models. They are objects that contain properties with values. The developer will control which properties are available by configuration. Properties are configured by adding fields to the entry.
 
-### Configuration
+### Example
 
 For an entry to be made available it first needs to be configured.
 
@@ -18,11 +18,11 @@ return [
 ];
 ```
 
-#### File location
+### File location
 
 The configuration of your entries live in the default `resources/entries` folder. However you are free the configure a different path by changing the `cms.entries.path` configuration.
 
-#### Properties
+### Properties
 
 These are all the properties made available for configurating an entry.
 

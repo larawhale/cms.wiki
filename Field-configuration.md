@@ -1,7 +1,7 @@
 
 Fields can be seen as the properties of an entry. Fields keep track of the value, how they are validated, how the input field should be rendered in the user interface and much more.
 
-### Configuration
+### Example
 
 Field configurations are added to an entry configuration.
 
@@ -45,7 +45,7 @@ By default all fields will be handled by the `InputField` class. This field clas
 
 It is possible to create your own custom field classes. You might for example wish to render a more complex input field in the user interface or do some additional things during the saving to the database.
 
-This can be done by creating a class that implements the `AbstractFieldInterface` and adding it to the `cms.fields.classes` configuration array. There is an `AbstractField` class available that implements all the interface methods except `renderInput`. Another option would be to extend from other existing field classes, `InputField` for example.
+This can be done by creating a class that implements the `AbstractFieldInterface` and adding it to the `cms.fields.classes` configuration array. There is an `AbstractField` class available that implements all the interface methods except `renderInput`. Another option would be to extend from other existing field classes that might already have some implementations you need, `InputField` for example.
 
 Example:
 
@@ -67,8 +67,7 @@ class CustomField extends AbstractField
      */
     public function renderInput(): string
     {
-        // Implement the method missing in `AbstractField`.
-
+        // Render a custom view.
         return render('custom.field', [
             'value' => $this->inputValue(),
             ...,
@@ -100,7 +99,7 @@ return [
     ...,
     'fields' => [
         'classes' => [
-            'custom_type' => App\Library\Fields\CustomField::class,
+            'custom_field' => App\Library\Fields\CustomField::class,
         ],
     ],
     ...,
@@ -117,8 +116,8 @@ return [
     ...,
     'fields' => [
         [
-            'key' => 'custom_key',
-            'type' => 'custom_type',
+            'key' => 'my_custom_field',
+            'type' => 'custom_field',
         ],
     ],
 ];
