@@ -38,6 +38,10 @@ return [
 ```
 More information can be found at the [entries configuration](https://github.com/larawhale/cms/wiki/Entry-configuration) and [fields configutation](https://github.com/larawhale/cms/wiki/Field-configuration) documentation.
 
+This configuration will result in the following form to be rendered in the user interface.
+
+![Rendered post entry form](https://user-images.githubusercontent.com/8861831/83181950-e2411780-a125-11ea-8660-27a7b7fe8930.png)
+
 The configured fields of this entry have now been made available in the configured `resources/views/entries/post.blade.php` file.
 
 ```html
