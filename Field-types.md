@@ -10,6 +10,7 @@ By default all fields will be handled by the [input](#input) field. This means t
 
 ### Input
 
+Usage: `'type' => 'text'` <br />
 Class: [`InputField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/InputField.php)
 
 This field is focused on rendering an `<input>` element. It will use the value of `type` that has been configured in your field configuration as the `type` attribute of the `<input>` element.
