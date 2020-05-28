@@ -36,6 +36,7 @@ return [
     ],
 ];
 ```
+More information can be found at the [entry configuration](https://github.com/larawhale/cms/wiki/Entry-configuration) and [field configutation](https://github.com/larawhale/cms/wiki/Field-configuration) documentation.
 
 The configured fields of this entry have now been made available in the configured `resources/views/entries/post.blade.php` file.
 
