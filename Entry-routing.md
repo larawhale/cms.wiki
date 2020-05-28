@@ -24,7 +24,7 @@ A field will now be rendered in the user interface where the users can fill in a
 
 ### Rendering
 
-As mentioned [before](https://github.com/larawhale/cms/wiki/Entry-configuration#Properties) the `view` property in the entry configuration can be used to point to a blade view that should be rendered when this type of entry is displayed in the browsers.
+As mentioned in the [entry configuration](https://github.com/larawhale/cms/wiki/Entry-configuration#Properties), the `view` property in the entry configuration can be used to point to a blade view that should be rendered when this type of entry is displayed in the browsers.
 
 The above example will utilize the `resources/views/entries/post.blade.php` file to render the content. This view will receive an [`Entry`](https://github.com/larawhale/cms/blob/master/src/app/Library/Entries/Entry.php) instance on which all the configured fields are made available as properties.
 
@@ -36,3 +36,5 @@ The above example will utilize the `resources/views/entries/post.blade.php` file
 
 {!! $entry->body !!}
 ```
+
+There is no limitation on how to write these blade files. Developer can write these files just how they [are used to](https://laravel.com/docs/master/blade).

@@ -1,12 +1,34 @@
 The `type` property will allow you to control how a field should behave.
 
-<!-- Add list of all types here -->
+The following field types are available:
+
+| Type | Value |
+|-|-|
+| [Input](#input) | `'text'` |
+| [Checkbox](#checkbox) | `'checkbox'` |
+| [Entry select](#entry-select) | `'entry_select'` |
+| [File](#file) | `'file'` |
+| [Model select](#model-select) | `'model_select'` |
+| [Multi select](#multi-select) | `'multi_select'` |
+| [Radio](#Radio) | `'radio'` |
+| [Select](#Select) | `'select'` |
+| [Textarea](#Textarea) | `'textarea'` |
+
+<br />
+
+---
+
+<br />
 
 ### Default
 
 By default all fields will be handled by the [input](#input) field. This means this package will use this type whenever a value for `type` in the field configuration is used that has not been configured in the `cms.fields.classes` array.
 
+<br />
+
 ---
+
+<br />
 
 ### Input
 
@@ -28,14 +50,22 @@ This field allows additional configuration in the `config` property.
 | `input_attributes` | array | An array that is used to pass on additional attributes to the rendered `<input>` element. All possible attributes could for example be found [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#Attributes). |
 
 
+<br />
+
 ---
+
+<br />
 
 ### Checkbox
 
 Usage: `'type' => 'checkbox'` <br />
 Class: [`CheckableField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/CheckableField.php)
 
+<br />
+
 ---
+
+<br />
 
 ### Entry select
 
@@ -56,7 +86,11 @@ This field allows additional configuration in the `config` property.
 | `query_constraint` | callable | A callback that is used to alter the query that fetches records from the database. Eg: `'query_constraint' => function ($q) { $q->limit(15); }` |
 <!-- Do not add documentation of `model_class` yet. It is not really possible yet to have a custom entry model class. -->
 
+<br />
+
 ---
+
+<br />
 
 ### File
 
@@ -73,7 +107,11 @@ This field allows additional configuration in the `config` property.
 |-|-|-|
 | `file_path` | string | A path to a directory in your default storage disk where the files should be stored. |
 
+<br />
+
 ---
+
+<br />
 
 ### Model select
 
@@ -93,7 +131,11 @@ This field allows additional configuration in the `config` property.
 | `model_class` | string | A class name of the model that is used to fetch records from the database |
 | `query_constraint` | callable | A callback that is used to alter the query that fetches records from the database. Eg: `'query_constraint' => function ($q) { $q->limit(15); }` |
 
+<br />
+
 ---
+
+<br />
 
 ### Multi select
 
@@ -110,14 +152,22 @@ This field allows additional configuration in the `config` property.
 |-|-|-|
 | `list` | array | An array of options that will be rendered in the dropdown where the key is the value that is being stored and the value is the label being displayed. |
 
+<br />
+
 ---
+
+<br />
 
 ### Radio
 
 Usage: `'type' => 'radio'` <br />
 Class: [`CheckableField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/CheckableField.php)
 
+<br />
+
 ---
+
+<br />
 
 ### Select
 
@@ -135,7 +185,11 @@ This field allows additional configuration in the `config` property.
 | `input_attributes` | array | An array that is used to pass on additional attributes to the rendered `<select>` element. All possible attributes could for example be found [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select#Attributes). |
 | `list` | array | An array of options that will be rendered as `<option>` elements where the key is the value that is being stored and the value is the label being displayed. |
 
+<br />
+
 ---
+
+<br />
 
 ### Textarea
 
@@ -151,3 +205,5 @@ This field allows additional configuration in the `config` property.
 | Property | Type | Description |
 |-|-|-|
 | `input_attributes` | array | An array that is used to pass on additional attributes to the rendered `<textarea>` element. All possible attributes could for example be found [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea#Attributes). |
+
+<br />
