@@ -33,4 +33,4 @@ These are all the properties made available for configurating an entry.
 | `single` | boolean | A boolean that indicates if there should only exist one of this entry type. |
 | `table_columns` | array | An array of field keys that are used to render the table on the overview page. By default it will display the `id`, `type`, `updated_at` and `created_at`. Prefix a field key with `entry_model:` to retrieve the value from the entry model rather than from a field, eg: `entry_model:id`. |
 | `view` | string | A reference to a blade file that is used to render when a user visits the url on which the entry is made available. This property is only required when the entry has a so called [`route_field_type`](#making-entries-url-accessible). |
-| `fields` | array | An array of [fields configurations](#fields-configuration) that should be made available to the entry as well as rendered in forms of the user interface. |
+| `fields` | array | An array of [fields configurations](https://github.com/larawhale/cms/wiki/Field-configuration) that should be made available to the entry as well as rendered in forms of the user interface. |
