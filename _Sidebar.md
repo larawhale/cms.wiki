@@ -5,6 +5,7 @@
 
 #### Entries
 [Configuration](https://github.com/larawhale/cms/wiki/Entry-configuration) <br />
+[Routing](https://github.com/larawhale/cms/wiki/Entry-routing) <br />
 
 #### Fields
 [Configuration](https://github.com/larawhale/cms/wiki/Field-configuration) <br />
