@@ -18,14 +18,6 @@ composer require larawhale/cms
 **NOTE!** <br />
 At the moment the `larawhale` namespace is already in use on Packagist, the owner has been contacted to add this package. For now the package can be added as repository to the `composer.json`. More information can be found in the [composer documentation](https://getcomposer.org/doc/05-repositories.md#vcs).
 
-### Database
-
-After installation you should run the migrations:
-
-```
-php artisan migrate
-```
-
 ### Publish
 
 Last but not least you should publish the resources by using the `cms` tag:
@@ -46,6 +38,14 @@ This package also provides separate publishing tags to prevent your application 
     All the views that are rendered as the user interface.
   - `cms.lang`<br>
     The translations used in the user interface.
+
+### Database
+
+After installation you should run the migrations:
+
+```
+php artisan migrate
+```
 
 ### Creating a user
 
