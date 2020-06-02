@@ -20,7 +20,7 @@ At the moment the `larawhale` namespace is already in use on Packagist, the owne
 
 ### Publish
 
-Last but not least you should publish the resources by using the `cms` tag:
+Publish the resources by using the `cms` tag:
 
 ```
 php artisan vendor:publish --tag=cms
@@ -41,7 +41,7 @@ This package also provides separate publishing tags to prevent your application 
 
 ### Database
 
-After installation you should run the migrations:
+After publishing and optionally altering the configuration file, you should run the migrations:
 
 ```
 php artisan migrate
