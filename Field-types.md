@@ -4,7 +4,7 @@ The following field types are available:
 
 | Type | Value |
 |-|-|
-| [Input](#input) | `'text'|'date'|...` |
+| [Input](#input) | `'text' 'date' '...'` |
 | [Checkbox](#checkbox) | `'checkbox'` |
 | [Entry select](#entry-select) | `'entry_select'` |
 | [Fields](#fields) | `'fields'` |
