@@ -7,6 +7,7 @@ The following field types are available:
 | [Input](#input) | `'text'` |
 | [Checkbox](#checkbox) | `'checkbox'` |
 | [Entry select](#entry-select) | `'entry_select'` |
+| [Fields](#fields) | `'fields'` |
 | [File](#file) | `'file'` |
 | [Model select](#model-select) | `'model_select'` |
 | [Multi select](#multi-select) | `'multi_select'` |
@@ -85,6 +86,27 @@ This field allows additional configuration in the `config` property.
 | `list_item_label_key` | string | A string of a property name from the model that is used to display as option label. This value can be dot notated to retrieve deep properties. |
 | `query_constraint` | callable | A callback that is used to alter the query that fetches records from the database. Eg: `'query_constraint' => function ($q) { $q->limit(15); }` |
 <!-- Do not add documentation of `model_class` yet. It is not really possible yet to have a custom entry model class. -->
+
+<br />
+
+---
+
+<br />
+
+### Fields
+
+Usage: `'type' => 'fields'` <br />
+Class: [`FieldsField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/FieldsField.php)
+
+A field that will render child fields.
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `fields` | array | An array of fields configured exactly the same way as how one would do for entries. |
 
 <br />
 
