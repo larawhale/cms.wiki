@@ -10,6 +10,8 @@ The following field types are available:
 | [Fields](#fields) | `'fields'` |
 | [File](#file) | `'file'` |
 | [Model select](#model-select) | `'model_select'` |
+| [Multi entry select](#multi-entry-select) | `'multi_entry_select'` |
+| [Multi model select](#multi-model-select) | `'multi_model_select'` |
 | [Multi select](#multi-select) | `'multi_select'` |
 | [Radio](#Radio) | `'radio'` |
 | [Select](#Select) | `'select'` |
@@ -141,6 +143,55 @@ Usage: `'type' => 'model_select'` <br />
 Class: [`ModelSelectField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/ModelSelectField.php)
 
 This field will render a `<select>` element with `<option>` that represent database records of the configured `model_class`.
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `list_item_label_key` | string | A string of a property name from the model that is used to display as option label. This value can be dot notated to retrieve deep properties. |
+| `input_attributes` | array | An array that is used to pass on additional attributes to the rendered `<select>` element. All possible attributes could for example be found [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select#Attributes). |
+| `model_class` | string | A class name of the model that is used to fetch records from the database |
+| `query_constraint` | callable | A callback that is used to alter the query that fetches records from the database. Eg: `'query_constraint' => function ($q) { $q->limit(15); }` |
+
+<br />
+
+---
+
+<br />
+
+### Multi entry select
+
+Usage: `'type' => 'multi_entry_select'` <br />
+Class: [`MultiEntrySelectField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/MultiEntrySelectField.php)
+
+A field that renders a dropdown where the user can select multiple entries. This field is a combination of the [entry select](#entry-select) and [multi select](#multi-select) fields.
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `entry_type` | string | A type of entry that is used to fetch from the database. |
+| `input_attributes` | array | An array that is used to pass on additional attributes to the rendered `<select>` element. All possible attributes could for example be found [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select#Attributes). |
+| `list_item_label_key` | string | A string of a property name from the model that is used to display as option label. This value can be dot notated to retrieve deep properties. |
+| `query_constraint` | callable | A callback that is used to alter the query that fetches records from the database. Eg: `'query_constraint' => function ($q) { $q->limit(15); }` |
+<!-- Do not add documentation of `model_class` yet. It is not really possible yet to have a custom entry model class. -->
+
+<br />
+
+---
+
+<br />
+
+### Multi model select
+
+Usage: `'type' => 'multi_model_select'` <br />
+Class: [`MultiModelSelectField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/MultiModelSelectField.php)
+
+A field that renders a dropdown where the user can select multiple models. This field is a combination of the [model select](#model-select) and [multi select](#multi-select) fields.
 
 **Additional configuration**
 
