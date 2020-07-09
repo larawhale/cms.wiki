@@ -9,6 +9,7 @@ The following field types are available:
 | [Entry select](#entry-select) | `'entry_select'` |
 | [Fields](#fields) | `'fields'` |
 | [File](#file) | `'file'` |
+| [Image](#image) | `'image'` |
 | [Model select](#model-select) | `'model_select'` |
 | [Multi entry select](#multi-entry-select) | `'multi_entry_select'` |
 | [Multi model select](#multi-model-select) | `'multi_model_select'` |
@@ -130,6 +131,25 @@ This field allows additional configuration in the `config` property.
 | Property | Type | Description |
 |-|-|-|
 | `file_path` | string | A path to a directory in your default storage disk where the files should be stored. |
+
+<br />
+
+### Image
+
+Usage: `'type' => 'image'` <br />
+Class: [`ImageField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/ImageField.php)
+
+A field that will render an input where the user can select an image to upload. The selected image is previewed.
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `image_path` | string | A path to a directory in your default storage disk where the images should be stored. |
+| `preview_height` | string\|integer | The max height of the container in which the image should be previewed. The image itself will be contained in the height of the container |
+| `preview_width` | string\|integer | The max width of the container in which the image should be previewed. The image itself will be contained in the width of the container |
 
 <br />
 

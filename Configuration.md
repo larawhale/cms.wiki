@@ -33,9 +33,13 @@ return [
 
             'checkbox' => \LaraWhale\Cms\Library\Fields\CheckableField::class,
             'entry_select' => \LaraWhale\Cms\Library\Fields\EntrySelectField::class,
+            'fields' => \LaraWhale\Cms\Library\Fields\FieldsField::class,
             'file' => \LaraWhale\Cms\Library\Fields\FileField::class,
+            'image' => \LaraWhale\Cms\Library\Fields\ImageField::class,
             'input' => \LaraWhale\Cms\Library\Fields\InputField::class,
             'model_select' => \LaraWhale\Cms\Library\Fields\ModelSelectField::class,
+            'multi_entry_select' => \LaraWhale\Cms\Library\Fields\MultiEntrySelectField::class,
+            'multi_model_select' => \LaraWhale\Cms\Library\Fields\MultiModelSelectField::class,
             'multi_select' => \LaraWhale\Cms\Library\Fields\MultiSelectField::class,
             'radio' => \LaraWhale\Cms\Library\Fields\CheckableField::class,
             'select' => \LaraWhale\Cms\Library\Fields\SelectField::class,
@@ -47,6 +51,14 @@ return [
          * requests. The value of this field will be used to create a route.
          */
         'route_field_type' => 'route',
+
+        /**
+         * Configuration specifically to the image field.
+         */
+        'image_field' => [
+            'default_preview_height' => '200px',
+            'default_preview_width' => '100%',
+        ],
     ],
 
     'database' => [
@@ -105,5 +117,4 @@ return [
     ],
 
 ];
-
 ```
