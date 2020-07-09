@@ -134,6 +134,10 @@ This field allows additional configuration in the `config` property.
 
 <br />
 
+---
+
+<br />
+
 ### Image
 
 Usage: `'type' => 'image'` <br />
