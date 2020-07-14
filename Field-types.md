@@ -6,6 +6,7 @@ The following field types are available:
 |-|-|
 | [Input](#input) | `'text' 'date' '...'` |
 | [Checkbox](#checkbox) | `'checkbox'` |
+| [Checkboxes](#checkbox) | `'checkboxes'` |
 | [Entry select](#entry-select) | `'entry_select'` |
 | [Fields](#fields) | `'fields'` |
 | [File](#file) | `'file'` |
@@ -15,6 +16,7 @@ The following field types are available:
 | [Multi model select](#multi-model-select) | `'multi_model_select'` |
 | [Multi select](#multi-select) | `'multi_select'` |
 | [Radio](#Radio) | `'radio'` |
+| [Radios](#Radio) | `'radios'` |
 | [Select](#Select) | `'select'` |
 | [Textarea](#Textarea) | `'textarea'` |
 
@@ -64,6 +66,33 @@ This field allows additional configuration in the `config` property.
 
 Usage: `'type' => 'checkbox'` <br />
 Class: [`CheckableField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/CheckableField.php)
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
+
+<br />
+
+---
+
+<br />
+
+### Checkboxes
+
+Usage: `'type' => 'checkboxes'` <br />
+Class: [`CheckboxesField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/CheckboxesField.php)
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
 
 <br />
 
@@ -257,6 +286,33 @@ This field allows additional configuration in the `config` property.
 
 Usage: `'type' => 'radio'` <br />
 Class: [`CheckableField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/CheckableField.php)
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
+
+<br />
+
+---
+
+<br />
+
+### Radios
+
+Usage: `'type' => 'radios'` <br />
+Class: [`RadiosField`](https://github.com/larawhale/cms/blob/master/src/app/Library/Fields/RadiosField.php)
+
+**Additional configuration**
+
+This field allows additional configuration in the `config` property.
+
+| Property | Type | Description |
+|-|-|-|
+| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
 
 <br />
 
