@@ -73,7 +73,7 @@ This field allows additional configuration in the `config` property.
 
 | Property | Type | Description |
 |-|-|-|
-| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
+| `inline` | bool | Determines if the label and input should be stacked vertically or horizontally. |
 
 <br />
 
@@ -92,7 +92,7 @@ This field allows additional configuration in the `config` property.
 
 | Property | Type | Description |
 |-|-|-|
-| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
+| `inline` | bool | Determines if the label and input should be stacked vertically or horizontally. |
 
 <br />
 
@@ -293,7 +293,7 @@ This field allows additional configuration in the `config` property.
 
 | Property | Type | Description |
 |-|-|-|
-| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
+| `inline` | bool | Determines if the label and input should be stacked vertically or horizontally. |
 
 <br />
 
@@ -312,7 +312,7 @@ This field allows additional configuration in the `config` property.
 
 | Property | Type | Description |
 |-|-|-|
-| `inline` | bool | Determines if the label should be stacked vertically or horizontally. |
+| `inline` | bool | Determines if the label and input should be stacked vertically or horizontally. |
 
 <br />
 
